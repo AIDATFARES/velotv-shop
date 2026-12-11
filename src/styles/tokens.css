@@ -1,0 +1,62 @@
+/* VeloTV design tokens: graphite-black canvas, solid electric-lime primary, warm-grey accent, 6-12px corners, no gradients or glows */
+:root {
+  --bg: #121314;
+  --bg-2: #1a1c1e;
+  --bg-3: #24272a;
+  --panel: #202326;
+  --panel-2: #1b1d20;
+  --card: #1e2124;
+  --field: #181a1c;
+  --surface: #1e2124;
+  --surface-2: #2a2d31;
+  --border: #2f3338;
+  --border-strong: #454a50;
+
+  --text: #f3f1ec;
+  --text-2: #d6d3cb;
+  --muted: #a9a69d;
+  --link: #c6f432;
+
+  --c1: #c6f432;
+  --c1-deep: #aedb1f;
+  --c2: #cfc8bd;
+  --c2-ink: #e0d9cc;
+  --c3: #c6f432;
+  --c3-soft: rgba(198, 244, 50, 0.12);
+  --ink: #121314;
+  --night: #0b0c0d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #7be3a6;
+  --danger: #ff8a80;
+  --warn: #f1c27a;
+
+  --grad: #c6f432;
+  --grad-warm: #cfc8bd;
+  --grad-text: #c6f432;
+  --grad-aurora: #1a1c1e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --glow: none;
+  --lift: 0 2px 6px rgba(0, 0, 0, 0.4);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}
